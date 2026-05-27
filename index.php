@@ -22,9 +22,7 @@
             <h1>Bienvenido</h1>
             <div class="card">
                 <p>Esta aplicación demuestra:</p>
-                <p><strong>✓ Consumo de servicios web</strong> - Integración con APIs públicas (JSONPlaceholder)</p>
-                <p><strong>✓ Código documentado</strong> - Funciones con comentarios PHPDoc</p>
-                <p><strong>✓ Interfaz amigable</strong> - Diseño responsive y moderno</p>
+                <p><strong>Consumo de servicios web</strong> - Integración con APIs públicas (JSONPlaceholder)</p>
             </div>
         </div>
 
