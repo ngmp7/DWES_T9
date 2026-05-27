@@ -1,40 +1,36 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-<meta charset="UTF-8">
-
-<style>
-
-body{
-    font-family:Arial;
-    text-align:center;
-    background:#f5f5f5;
-}
-
-a{
-    display:block;
-    width:300px;
-    margin:20px auto;
-    padding:15px;
-    background:#007bff;
-    color:white;
-    text-decoration:none;
-    border-radius:10px;
-}
-
-</style>
-
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aplicación Biblioteca</title>
+    <link rel="stylesheet" href="css/styles.css">
 </head>
-
 <body>
+    <div class="container">
+        <div class="welcome-box">
+            <h1>Aplicación Biblioteca</h1>
+            <p>Gestión de libros y consumo de servicios web</p>
+        </div>
 
-<h1>Aplicación Biblioteca</h1>
+        <nav>
+            <a href="test_page.php">Página de Pruebas</a>
+            <a href="usuarios_api.php">Usuarios API</a>
+        </nav>
 
-<a href="listar.php">Ver Libros</a>
+        <div class="content">
+            <h1>Bienvenido</h1>
+            <div class="card">
+                <p>Esta aplicación demuestra:</p>
+                <p><strong>✓ Consumo de servicios web</strong> - Integración con APIs públicas (JSONPlaceholder)</p>
+                <p><strong>✓ Código documentado</strong> - Funciones con comentarios PHPDoc</p>
+                <p><strong>✓ Interfaz amigable</strong> - Diseño responsive y moderno</p>
+            </div>
+        </div>
 
-<a href="insertar.php">Añadir Libro</a>
-
-<a href="api.php">Usuarios API</a>
-
+        <footer>
+            <p>Tarea 9: Aplicaciones web híbridas</p>
+        </footer>
+    </div>
 </body>
 </html>
